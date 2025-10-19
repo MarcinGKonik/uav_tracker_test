@@ -281,8 +281,8 @@ if __name__ == "__main__":
     
     # Initialize tracker
     tracker = UAVTracker(
-        video_path1="camera1_video.mp4",  # 2x zoom camera
-        video_path2="camera2_video.mp4",  # 20x zoom camera
+        video_path1="videos/drone_main.mp4",  # 2x zoom camera
+        video_path2="videos/drone_zoom.mp4",  # 20x zoom camera
         camera_setup=camera_setup,
         detector_method='motion'
     )
